@@ -13,12 +13,17 @@ final class AuthLoading extends AuthState {}
 final class AuthUnauthenticated extends AuthState {}
 
 final class AuthAuthenticated extends AuthState {
-  const AuthAuthenticated({required this.uid, this.email});
+  const AuthAuthenticated({
+    required this.uid,
+    this.email,
+    this.displayName,
+  });
   final String uid;
   final String? email;
+  final String? displayName;
 
   @override
-  List<Object?> get props => [uid, email];
+  List<Object?> get props => [uid, email, displayName];
 }
 
 final class AuthFailed extends AuthState {

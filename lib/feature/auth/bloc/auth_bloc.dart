@@ -24,7 +24,11 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
 
   AuthState _stateFor(User? user) => user == null
       ? AuthUnauthenticated()
-      : AuthAuthenticated(uid: user.uid, email: user.email);
+      : AuthAuthenticated(
+          uid: user.uid,
+          email: user.email,
+          displayName: user.displayName,
+        );
 
   Future<void> _onSignIn(AuthSignInEvent event, Emitter<AuthState> emit) async {
     emit(AuthLoading());
