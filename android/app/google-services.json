@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "259505353434",
+    "project_id": "buglog-b410b",
+    "storage_bucket": "buglog-b410b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259505353434:android:4dc5e312ab070d2df6abe3",
+        "android_client_info": {
+          "package_name": "com.zeenfic.buglog"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "259505353434-bbnq345lk2ekuffite736nuv4papljpv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zeenfic.buglog",
+            "certificate_hash": "682fc836472a34f76c86d252311b518e16c76b8f"
+          }
+        },
+        {
+          "client_id": "259505353434-4pd0dabsneef0p48a5c4o7mla0vn45ff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjOuOp_4OYweokbj4FVHL_biwQ4oDM_XE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "259505353434-4pd0dabsneef0p48a5c4o7mla0vn45ff.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
