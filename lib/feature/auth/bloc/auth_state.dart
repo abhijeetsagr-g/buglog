@@ -13,11 +13,7 @@ final class AuthLoading extends AuthState {}
 final class AuthUnauthenticated extends AuthState {}
 
 final class AuthAuthenticated extends AuthState {
-  const AuthAuthenticated({
-    required this.uid,
-    this.email,
-    this.displayName,
-  });
+  const AuthAuthenticated({required this.uid, this.email, this.displayName});
   final String uid;
   final String? email;
   final String? displayName;

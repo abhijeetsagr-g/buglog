@@ -17,6 +17,7 @@ class GoogleSignInImpl implements AuthService {
   @override
   Future<User?> signInWithGoogle() async {
     try {
+      // google sign in procedure
       final account = await _signIn.authenticate();
       final credential = GoogleAuthProvider.credential(
         idToken: account.authentication.idToken,

@@ -131,9 +131,7 @@ void main() {
           return AuthBloc(auth: auth);
         },
         act: (bloc) => bloc.add(AuthSignOutEvent()),
-        expect: () => [
-          const AuthFailed('Sign-out failed. Please try again.'),
-        ],
+        expect: () => [const AuthFailed('Sign-out failed. Please try again.')],
       );
     });
 

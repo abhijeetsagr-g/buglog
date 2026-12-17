@@ -22,6 +22,7 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
     );
   }
 
+  // Check if Signned
   AuthState _stateFor(User? user) => user == null
       ? AuthUnauthenticated()
       : AuthAuthenticated(
